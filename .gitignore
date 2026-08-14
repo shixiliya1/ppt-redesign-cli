@@ -1,0 +1,15 @@
+# Runtime dependencies
+node_modules/
+
+# Generated presentations and inspection artifacts
+*.pptx
+*.ndjson
+*.layout.json
+report/
+reports/
+
+# Rendered previews and operating-system clutter
+*.png
+*.webp
+.DS_Store
+Thumbs.db

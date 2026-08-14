@@ -1,0 +1,28 @@
+{
+  "name": "ppt-redesign-cli",
+  "version": "0.1.0",
+  "description": "Reusable local CLI for restyling PPTX files while preserving visible text.",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "ppt-redesign": "./bin/ppt-redesign.mjs"
+  },
+  "keywords": [
+    "pptx",
+    "powerpoint",
+    "redesign",
+    "cli"
+  ],
+  "scripts": {
+    "inspect": "node ./bin/ppt-redesign.mjs inspect",
+    "redesign": "node ./bin/ppt-redesign.mjs redesign",
+    "verify": "node ./bin/ppt-redesign.mjs verify"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "peerDependencies": {
+    "@oai/artifact-tool": ">=2.8.43 <3"
+  }
+}
