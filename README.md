@@ -1,5 +1,7 @@
 # PPT Redesign CLI
 
+[中文](README.md) · [English](README.en.md) · [日本語](README.ja.md)
+
 把一次性的重设计脚本变成可重复使用的本地命令行工具。它不依赖固定路径，也不会默认覆盖已有输出。
 
 ## 前提
