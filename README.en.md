@@ -2,6 +2,8 @@
 
 [中文](README.md) · [English](README.en.md) · [日本語](README.ja.md)
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 Turn a one-off PowerPoint redesign script into a reusable local command-line tool. It does not rely on fixed paths and never overwrites existing output by default.
 
 ## Requirements
@@ -57,3 +59,7 @@ node .\bin\ppt-redesign.mjs --help
 ```
 
 The repository contains only CLI source code, configuration examples, and documentation. Your PPTX files, inspection output, rendered images, and temporary reports are not version-controlled.
+
+## License
+
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)

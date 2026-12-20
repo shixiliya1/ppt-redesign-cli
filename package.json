@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "description": "Reusable local CLI for restyling PPTX files while preserving visible text.",
   "private": true,
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "type": "module",
   "bin": {
     "ppt-redesign": "./bin/ppt-redesign.mjs"

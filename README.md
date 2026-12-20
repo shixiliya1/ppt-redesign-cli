@@ -2,6 +2,8 @@
 
 [中文](README.md) · [English](README.en.md) · [日本語](README.ja.md)
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 把一次性的重设计脚本变成可重复使用的本地命令行工具。它不依赖固定路径，也不会默认覆盖已有输出。
 
 ## 前提
@@ -57,3 +59,7 @@ node .\bin\ppt-redesign.mjs --help
 ~~~
 
 仓库只包含 CLI 源码、配置示例和文档。用户的 PPTX 文件、检查结果、渲染图片和临时报告均不会纳入版本控制。
+
+## 许可证
+
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)

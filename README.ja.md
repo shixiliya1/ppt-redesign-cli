@@ -2,6 +2,8 @@
 
 [中文](README.md) · [English](README.en.md) · [日本語](README.ja.md)
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 一度きりの PowerPoint 再デザインスクリプトを、再利用可能なローカル CLI ツールにします。固定パスに依存せず、既存の出力を既定で上書きしません。
 
 ## 前提条件
@@ -57,3 +59,7 @@ node .\bin\ppt-redesign.mjs --help
 ```
 
 リポジトリには CLI のソースコード、設定例、ドキュメントだけが含まれます。PPTX ファイル、検査結果、レンダリング画像、一時レポートはバージョン管理されません。
+
+## ライセンス
+
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)
